@@ -1,6 +1,6 @@
-# MWP / ICM + OKF Workspace Template
+# logseq-notes
 
-A repository template that organizes a sequential, human-reviewed agent
+A workspace that organizes a sequential, human-reviewed agent
 workflow using filesystem structure (MWP / ICM) and packages reusable
 knowledge as portable Markdown documents with structured metadata (OKF).
 
